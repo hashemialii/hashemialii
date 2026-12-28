@@ -25,10 +25,10 @@ STACK = {"bi": ["Django", "PostgreSQL", "Redis", "Celery", "pandas", "React", "D
          "geo": ["FastAPI", "Redis"]}
 TECH = ["pandas", "Celery", "Django", "PostgreSQL", "Redis", "FastAPI", "Docker", "Next.js", "React", "Grafana"]
 THEMES = {
- "light": dict(panel="#f6f6f4", edge="#dcdbd6", tile="#e6e5e0", node="#ffffff", grid="#e0dfda", text="#23211e", muted="#66625b",
-   area=dict(bi="#2f74b5", esg="#cc5c30", edu="#1f8f6c", sites="#b98212", geo="#bd4c7b", other="#a19c93")),
- "dark": dict(panel="#1d1c1a", edge="#36342f", tile="#2a2825", node="#2a2825", grid="#33312c", text="#f2efe9", muted="#b1aba0",
-   area=dict(bi="#5b93c9", esg="#d2693f", edu="#3fa585", sites="#c79328", geo="#cc6391", other="#7d786f")),
+ "light": dict(glow=("#cfeadd", "#e4f2ea", "#f3f9f6"), panel="#e4f2ea", edge="#bfdccf", tile="#d3e7dd", node="#ffffff", grid="#cfe3d9", text="#0b2b26", muted="#446159",
+   area=dict(bi="#2f74b5", esg="#cc5c30", edu="#1f8f6e", sites="#a87610", geo="#bd4c7b", other="#7f938b")),
+ "dark": dict(slope=("#000000", "#051311", "#0b2b26"), panel="#030b0a", edge="#23403a", tile="#0f2a25", node="#0f352e", grid="#17332d", text="#e7f3ed", muted="#b4c6bf",
+   area=dict(bi="#5b93c9", esg="#d2693f", edu="#3fa585", sites="#c79328", geo="#cc6391", other="#7d918a")),
 }
 
 # --- data -------------------------------------------------------------------
@@ -82,10 +82,20 @@ class Face:
 
 def esc(s): return s.replace("&", "&amp;").replace('"', "&quot;")
 
+def fill(w, h, t):
+    if "slope" in t:  # 160deg from the top left, black first
+        k = math.radians(160); dx, dy = math.sin(k), -math.cos(k); L = (w * dx + h * dy) / 2
+        c = t["slope"]; stops = f'<stop stop-color="{c[0]}"/><stop offset=".55" stop-color="{c[1]}"/><stop offset="1" stop-color="{c[2]}"/>'
+        return (f'<linearGradient id="g" gradientUnits="userSpaceOnUse" x1="{w / 2 - dx * L:.1f}" y1="{h / 2 - dy * L:.1f}" '
+                f'x2="{w / 2 + dx * L:.1f}" y2="{h / 2 + dy * L:.1f}">{stops}</linearGradient>')
+    c = t["glow"]; stops = f'<stop stop-color="{c[0]}"/><stop offset=".45" stop-color="{c[1]}"/><stop offset="1" stop-color="{c[2]}"/>'
+    return f'<radialGradient id="g" cx="0" cy="0" r="1" gradientTransform="translate(1 0) scale(1.2 .9)">{stops}</radialGradient>'
+
 def panel(w, h, title, body, t, css="", box=None):
     motion = f"<style>{css}@media(prefers-reduced-motion:reduce){{*{{animation:none!important}}}}</style>" if css else ""
     return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{box or f"0 0 {w} {h}"}" role="img" aria-label="{esc(title)}"><title>{esc(title)}</title>{motion}'
-            f'<rect x="1" y="1" width="{w - 2}" height="{h - 2}" rx="18" fill="{t["panel"]}" stroke="{t["edge"]}" stroke-width="2"/>{body}</svg>\n')
+            f'<defs>{fill(w, h, t)}</defs>'
+            f'<rect x="1" y="1" width="{w - 2}" height="{h - 2}" rx="18" fill="url(#g)" stroke="{t["edge"]}" stroke-width="2"/>{body}</svg>\n')
 
 def shade(c, k): return "#" + "".join(f"{round(int(c[i:i + 2], 16) * k):02x}" for i in (1, 3, 5))
 
