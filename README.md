@@ -1,55 +1,48 @@
-<h1 align="center">Ali Hashemi</h1>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/terrain-dark.svg">
+  <img src="assets/terrain-light.svg" width="100%" alt="Ali Hashemi, backend developer and technical product lead in Tehran. A contour map of the past 12 months of commits, with peaks named after project areas.">
+</picture>
 
-<p align="center">
-  <b>Python Backend Developer · Technical Product Lead</b><br>
-  I build production-ready backend systems — from data model and API to deployment, monitoring and maintenance.
-</p>
+I build backend systems and stay with them after launch: data model, API, admin panel, deployment, monitoring. I started out in budgeting and financial reporting, so I design the data model with the final report already in mind.
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/ali-hashemi-855252244/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:alihashemi9675@gmail.com"><img src="https://img.shields.io/badge/Email-alihashemi9675%40gmail.com-222?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
-  <img src="https://img.shields.io/badge/Based%20in-Tehran-444?style=flat-square" alt="Tehran">
-</p>
+[LinkedIn](https://www.linkedin.com/in/ali-hashemi-855252244/) &nbsp;&nbsp; [alihashemi9675@gmail.com](mailto:alihashemi9675@gmail.com)
 
----
+## What I work on
 
-### About
+| | |
+|:--|:--|
+| **Contracts & BI** | I own the architecture and lead the 8-person team. The platform covers 100+ partner companies across 15 service lines, takes contracts from template to signature, calculates earnings from their terms, and feeds the KPI dashboards used up to board level. |
+| **ESG & carbon** | Senior backend developer on a VSME reporting platform for companies in Italy. It connects a physics-based simulation engine, an NPV engine (EN 17463, ISO 15686-5), and an LLM pipeline that reads utility bills and validates what it extracts. |
+| **Education platform** | Public site, CMS, admin panel and monitoring, built and deployed end to end. Lighthouse 90+ on desktop and mobile. |
+| **Geospatial** | A FastAPI core service, an extended open-source geoprocessing engine running as a microservice, and a real-time weather service. |
+| **Portfolio sites** | Next.js in front, Python behind, with a panel the owner can edit. Lighthouse 99 on desktop. |
 
-- **Technical Product Lead & Backend Developer** — I own the architecture of an internal BI & contract-management platform covering 100+ partner companies across 15 service lines, and lead the 8-person team building it.
-- **Senior Backend Developer** on a carbon-emissions and ESG reporting platform (VSME) for companies in Italy.
-- Before software I worked in **budgeting and financial reporting**, so I design data models with the business report already in mind.
-- I take products **end to end**: requirements, data modelling, APIs, frontend, CI/CD, servers, monitoring and support after launch.
+## How the projects and tools connect
 
-### What I've built
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <img src="assets/stack-light.svg" width="100%" alt="Graph linking five project areas to the technologies used in each. PostgreSQL, Django, Redis and Docker connect to the most projects.">
+</picture>
 
-> My production work lives in private repositories. Happy to walk through the code on request.
+Also in regular use: Flask, Kafka, n8n, TypeScript, Nginx, GitLab CI, GitHub Actions, Power BI, scikit-learn and XGBoost.
 
-- **Business intelligence & contract management** — contract lifecycle from templates to print-ready, signed contracts; earnings calculated automatically from contract terms; 5-level role-based access; forecasting modules; SQL views feeding executive KPI dashboards. Used daily by managers up to the CEO and board.
-- **ESG & carbon reporting** — backend integrated with a physics-based simulation engine, NPV financial engine (EN 17463 / ISO 15686-5), and an **LLM-based utility-bill extraction pipeline** with hallucination-guard validation.
-- **Full education platform** — public website, CMS, separate admin panel and monitoring stack, built and deployed end to end. Lighthouse 90+ on desktop and mobile.
-- **Geospatial processing** — FastAPI core service, an extended open-source geoprocessing engine running as a microservice, and a real-time weather-data microservice.
-- **Professional portfolio sites** — Next.js frontend with a Python backend and an editable panel, tuned for speed (Lighthouse 99 desktop).
+## Commits per month
 
-### Tech stack
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/months-dark.svg">
+  <img src="assets/months-light.svg" width="100%" alt="Stacked columns of commits per month for the past 12 months, split by project area.">
+</picture>
 
-**Backend** &nbsp; Python · Django · Django REST Framework · FastAPI · Flask · Swagger/OpenAPI<br>
-**Data** &nbsp; PostgreSQL · SQL · schema design & query optimisation · Pandas · NumPy · Kafka · n8n<br>
-**Frontend** &nbsp; Next.js · React · TypeScript<br>
-**Infra** &nbsp; Docker · Docker Compose · Linux · Nginx · GitLab CI · GitHub Actions · CDN · Railway · Vercel<br>
-**Monitoring & BI** &nbsp; Grafana · Power BI<br>
-**AI** &nbsp; LLM-based document extraction · classic ML (scikit-learn, XGBoost)
+<!-- totals -->
+**1,265 commits** on 170 days in the past 12 months, and **263 merged pull requests** in total. Updated 28 December 2026.
+<!-- /totals -->
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,django,fastapi,flask,postgres,nextjs,react,ts,docker,nginx,linux,grafana,kafka,gitlab,githubactions&perline=15" alt="Tech stack">
-</p>
+Most of this work is in private repositories, so the graphics show totals only. I'm happy to walk through the code on request.
 
-### How I work
+<details>
+<summary>Education</summary>
 
-- **Ship working systems, not just pages** — admin panel, payments, roles, security, load testing and monitoring are part of the job.
-- **Data first** — get the model right and reporting becomes a query, not a monthly manual task.
-- **Own it after launch** — CI/CD, servers, dashboards and maintenance.
+- Professional Data Science Program, Dayche Academy of Data Science, 2021–2022
+- B.Sc., Islamic Azad University, South Tehran Branch, 2014–2019
 
-### Education
-
-- Professional Data Science Program — Dayche Academy of Data Science (2021–2022)
-- B.Sc. — Islamic Azad University, South Tehran Branch (2014–2019)
+</details>
