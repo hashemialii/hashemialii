@@ -21,9 +21,9 @@ The full contract lifecycle, from templates to signed, print-ready contracts. Ea
 
 A backend integrated with a physics-based simulation engine and an NPV financial engine (EN 17463, ISO 15686-5), plus an LLM pipeline that extracts data from utility bills and checks every value to catch hallucinations.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/edu-dark.svg"><img src="assets/edu-light.svg" width="100%" alt="Education platform: public site, CMS, admin panel, Django APIs, PostgreSQL and monitoring, built and deployed end to end. Lighthouse 90+."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/edu-dark.svg"><img src="assets/edu-light.svg" width="100%" alt="Education platform: public site, CMS, admin panel, Django APIs, mock exams, PostgreSQL and monitoring, built and deployed end to end. Lighthouse 90+."></picture>
 
-A public website, CMS, separate admin panel and monitoring stack, built and deployed end to end. Lighthouse 90+ on desktop and mobile.
+A public website, CMS, separate admin panel, mock exam service and monitoring stack, built and deployed end to end. Lighthouse 90+ on desktop and mobile.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/mock-dark.svg"><img src="assets/mock-light.svg" width="100%" alt="Mock exam platform: student app with autosave, exam engine, speaking booking, grading and results."></picture>
 
