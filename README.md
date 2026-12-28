@@ -1,4 +1,4 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/skyline-dark.svg"><img src="assets/skyline-light.svg" width="100%" alt="Ali Hashemi, technical product lead and Python backend developer, leading a team of eight, Tehran. The past 12 months of commits as a skyline, one tower per day, colored by project area."></picture>
+<a href="https://hashemialii.github.io/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/rebuild-still.png"><img src="assets/rebuild.webp" width="100%" alt="An old website falls apart and is rebuilt layer by layer until it is live. Click for the full version."></picture></a>
 
 <a href="https://www.linkedin.com/in/ali-hashemi-855252244/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/linkedin-dark.svg"><img src="assets/linkedin-light.svg" height="40" alt="LinkedIn"></picture></a> <a href="mailto:alihashemi9675@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/email-dark.svg"><img src="assets/email-light.svg" height="40" alt="Email alihashemi9675@gmail.com"></picture></a>
 
@@ -54,6 +54,8 @@ A separate exam service for the education platform. Sections are timed on the se
 - **Own it after launch.** CI/CD, servers, dashboards and maintenance.
 
 ## Activity
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/skyline-dark.svg"><img src="assets/skyline-light.svg" width="100%" alt="Ali Hashemi, technical product lead and Python backend developer, leading a team of eight, Tehran. The past 12 months of commits as a skyline, one tower per day, colored by project area."></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/months-dark.svg"><img src="assets/months-light.svg" width="100%" alt="Stacked columns of commits per month for the past 12 months, split by project area."></picture>
 
