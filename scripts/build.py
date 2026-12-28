@@ -25,10 +25,10 @@ STACK = {"bi": ["Django", "PostgreSQL", "Redis", "Celery", "pandas", "React", "D
          "geo": ["FastAPI", "Redis"]}
 TECH = ["pandas", "Celery", "Django", "PostgreSQL", "Redis", "FastAPI", "Docker", "Next.js", "React", "Grafana"]
 THEMES = {
- "light": dict(glow=("#cfeadd", "#e4f2ea", "#f3f9f6"), panel="#e4f2ea", edge="#bfdccf", tile="#d3e7dd", node="#ffffff", grid="#cfe3d9", text="#0b2b26", muted="#446159",
-   area=dict(bi="#2f74b5", esg="#cc5c30", edu="#1f8f6e", sites="#a87610", geo="#bd4c7b", other="#7f938b")),
- "dark": dict(slope=("#000000", "#051311", "#0b2b26"), panel="#030b0a", edge="#23403a", tile="#0f2a25", node="#0f352e", grid="#17332d", text="#e7f3ed", muted="#b4c6bf",
-   area=dict(bi="#5b93c9", esg="#d2693f", edu="#3fa585", sites="#c79328", geo="#cc6391", other="#7d918a")),
+ "light": dict(glow=("#ececec", "#f5f5f5", "#ffffff"), panel="#f5f5f5", edge="#d4d4d4", tile="#e6e6e6", node="#ffffff", grid="#e0e0e0", text="#000000", muted="#525252",
+   area=dict(bi="#2f74b5", esg="#cc5c30", edu="#1f8f6e", sites="#a87610", geo="#bd4c7b", other="#8a8a8a")),
+ "dark": dict(slope=("#000000", "#0a0a0a", "#171717"), panel="#050505", edge="#333333", tile="#1a1a1a", node="#1f1f1f", grid="#262626", text="#ffffff", muted="#b3b3b3",
+   area=dict(bi="#5b93c9", esg="#d2693f", edu="#3fa585", sites="#c79328", geo="#cc6391", other="#858585")),
 }
 
 # --- data -------------------------------------------------------------------
