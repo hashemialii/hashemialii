@@ -1,0 +1,26 @@
+name: Update profile graphics
+on:
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: profile
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq fonts-ubuntu python3-fonttools
+      - name: Rebuild from commit history
+        run: |
+          if [ -z "$METRICS_TOKEN" ]; then echo "METRICS_TOKEN is not set, keeping the current graphics."; exit 0; fi
+          /usr/bin/python3 scripts/build.py
+        env:
+          METRICS_TOKEN: ${{ secrets.METRICS_TOKEN }}
+          PROFILE_CONFIG: ${{ secrets.PROFILE_CONFIG }}
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md assets
+          git diff --cached --quiet || { git commit -m "Update profile graphics" && git push; }
