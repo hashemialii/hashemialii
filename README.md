@@ -60,7 +60,7 @@ A separate exam service for the education platform. Sections are timed on the se
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/months-dark.svg"><img src="assets/months-light.svg" width="100%" alt="Stacked columns of commits per month for the past 12 months, split by project area."></picture>
 
 <!-- totals -->
-**1,265 commits** on 170 days in the past 12 months, and **263 merged pull requests** in total. Updated 28 December 2026.
+**1,273 commits** on 170 days in the past 12 months, and **268 merged pull requests** in total. Updated 28 December 2026.
 <!-- /totals -->
 
 Most of this work is in private repositories, so the graphics show totals only. I'm happy to walk through the code on request.
